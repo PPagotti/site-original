@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+*
+{
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    font-family: "Orbitron", sans-serif;
+}
+html
+{
+    font-size: 65.5%;
+    
+}
+body
+{
+    background-image: url(../img/fundo.gif);
+    background-size: cover;
+    color: #fff;
+    width: 100%;
+    height: 100vh;
+    font-size: 3.5rem;
+    overflow-x: hidden;
+}
+header
+{
+    margin-top:  fixed;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo
+{
+    font-size: 3rem;
+    color: rgb(117, 73, 36);
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.logo:hover
+{
+    transform: scale(1.1);
+}
+nav a
+{
+    color: #fff;
+    font-size: 1.8rem;
+    margin-left: 4rem;
+    font-weight: 500;
+    position: relative;
+    cursor: pointer;
+    transition: 0.5s ease transparent;
+}
+nav a:hover,
+nav a.active
+{
+    color: rgb(117, 73, 36);
+    border-bottom: 3px solid #9E832B;
+    
+}
+section
+{
+    min-height: 100vh;
+    padding: 5rem 9% 5rem;
+}
+.home
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    margin-top: 20rem;
+}
+.home-content h1
+{
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+.home-content h3
+{
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+
+}
+.home-content p
+{
+    font-size: 1.6rem;
+
+}
+span
+{
+    color: rgb(117, 73, 36);
+}
+.home-img img
+{
+   position: relative;
+   cursor: pointer;
+   transition:  0.5s ease;
+}
+.home-img img:hover
+{
+    transform: scale(1.1);
+}
+.social-icons a
+{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent;
+    font-size: 3rem;
+    border-radius: 1rem;
+    border:0.2rem solid rgb(117, 73, 36);
+    margin-top: 1rem;
+}
+.social-icons a:hover
+{
+    transform: scale(1.1);
+    color: black;
+    box-shadow:0 0 25px rgb(117, 73, 36);
+    background-color: rgb(117, 73, 36);
+}
+.btn
+{
+    display: inline-block;
+    text-align: center;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    color: rgb(255, 255, 255);
+    background-color:rgb(117, 73, 36) ;
+    transition: 0.5s ease;
+    border-radius: 3rem;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+.btn:hover
+{
+    transform: scale(1.1)
+}
+.typing-text
+{
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 200px;
+}
+.typing-text span
+{
+    position: relative;
+}
+.typing-text span::before
+{
+    content: "";
+    color: rgb(117, 73, 36);
+    animation: words 28s infinite;
+}
+.typing-text span::after
+{
+    content: "";
+    position: absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    background-color: transparent;
+    border-left: 3px solid #000;    
+    animation: cursor 0.6s infinite;
+}
+@keyframes cursor{
+    to{
+        border-left: 3px solid #9E832B;
+    }
+}
+@keyframes words
+{
+    0%,25%{
+        content: "desenvolvedor de jogos";
+    }
+    26%,50%{
+        content: "pai de gato";
+    }
+    51%,75%{
+        content: "desempregado";
+    }
+    76%,100%{
+        content: "estudante";
+    }
+
+}
+@media (max-width: 995px)
+{
+    nav{
+        display: none;
+        position: absolute;
+        top: 0;
+        right: 0;
+        border-left: 3px solid #9E832B;
+        border-bottom: 3px solid #9E832B;
+        padding: 1rem;
+        background-color: rgba(0,0,0,0.8);
+        border-top: 0.1rem solid #9E832B;
+    }
+    nav.active
+    {
+        display: block;
+    }
+    nav a
+    {
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+    }
+    nav a:hover,nav a.active
+    {
+        padding: 1rem;
+        border-radius: 0.5rem;
+        border-bottom: 0.5rem solid #9E832B;
+    }
+
+}
+@media (max-width: 1000px)
+{
+    .home{
+        gap: 4rem;
+    }
+
+}
+@media(max-width:995px)
+{
+    .home{
+        flex-direction: column;
+        margin: 5rem 4rem;
+    }
+
+    .home .home-content h3{
+        font-size: 2.5rem;
+    }
+
+    .home-content h1{
+        font-size: 5rem;
+    }
+
+    .home-img img{
+        width: 40vh;
+        margin-top: 4rem;
+    }
+
+/*ocultar a checkbox*/
+}
+.menu-toggle
+{
+    display: none;
+}
+.menu-icon
+{
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    z-index: 101;
+}
+
+.menu-icon span
+{
+    display: block;
+    height: 4px;
+    background-color:  #9E832B;
+    border-radius: 2px;
+}
+
+@media (max-width: 995px)
+{
+    .menu-icon {
+        display: flex;
+    }
+    #menu-toggle:checked ~ nav
+    {
+        display: block;
+    }
+}
+
+
+.blocos h3
+{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid #9E832B;
+    padding-left: 1.5rem;
+    color: #e0e0e0;
+}
+
+section p
+{
+    font-size: 1.8rem;
+    line-height: 1.7rem;
+    color: #e0e0e0;
+    
+}
+
+#contato a
+{
+    color: #9E832B;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+#contato a:hover
+{
+    color: white;
+    text-decoration: underline;
+}
+.habilidades, .formacao, .experiencia, .servicos,contato
+{
+    margin-bottom: -1000rem;
+}
